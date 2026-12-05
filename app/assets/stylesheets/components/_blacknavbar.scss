@@ -7,10 +7,20 @@
   align-items: center;
   justify-content: space-between;
   border-bottom: 4px solid $rouge;
+  border-bottom: 2px solid #BC0100BD;
   position: sticky;
   top: 0;
   z-index: 100;
 
+}
+
+.blacknav-gauche {
+  display: flex;
+  align-items: center;
+}
+
+.blacknav-gauche a img {
+  margin: 5px 0;
 }
 
 .blacknav-container h4{
@@ -26,7 +36,9 @@
 .blacknav-droite {
   border-left: solid 1px $rouge;
   padding-left: 10px;
-  font-family: "Lobster" !important;
+  //font-family: "Lobster" !important;
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 300;
 }
 
 // test
@@ -40,16 +52,21 @@
 }
 
 .nvrainav-container a {
-  margin-bottom: 0;
-  height: 100%;
+  // margin-bottom: 0;
+  // height: 100%;
   line-height: 52px;
-  padding: 0 30px;
-  color: $blanc;
-  font-size: 22px;
+  padding: 0 22px;
+  color: #dcdcdcf0;
+  font-size: 18px;
   transition: 0.5s;
-  font-family: "Lobster";
+  font-weight: lighter;
+  //font-family: "Lobster";
+  font-family: "Source Sans 3", sans-serif;
+
 
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
 
 .nvrainav-container a:hover {
   translate: 0px -5px;

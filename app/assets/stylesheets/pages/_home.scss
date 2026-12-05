@@ -50,8 +50,8 @@
 
 .text-sur-video {
   color: $blanc;
-  margin-left: 120px;
-  margin-top: 50px;
+  margin-left: 60px;
+  margin-top: 30px;
 
 }
 
@@ -68,8 +68,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
 
 .text-sur-video h1 {
-  font-family: 'Great Vibes', cursive;
-  // font-family: 'Lobster', cursive;
+  // font-family: 'Great Vibes', cursive;
+  font-family: "Source Sans 3", sans-serif;
   font-size: 7rem;
   font-weight: 600;
   opacity: 0;
@@ -78,11 +78,19 @@
   z-index: 1000;
   text-shadow: 5px 5px 3px #161618;
   color: $blanc;
+  margin-bottom: 0;
 }
 
 .text-sur-video h1 span {
   font-size: 8rem;
 }
+
+.text-sur-video p {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
 
 @keyframes apparition {
   100% {
