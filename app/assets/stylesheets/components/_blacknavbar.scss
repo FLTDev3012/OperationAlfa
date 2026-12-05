@@ -21,6 +21,7 @@
 
 .blacknav-gauche a img {
   margin: 5px 0;
+  margin-right: 22px;
 }
 
 .blacknav-container h4{
@@ -38,14 +39,14 @@
   padding-left: 10px;
   //font-family: "Lobster" !important;
   font-family: "Source Sans 3", sans-serif;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 // test
 
 .nvrainav-container {
   color: $blanc;
-  height: 60px;
+  // height: 60px;
   display: flex;
   align-items: center;
   position: relative;
@@ -54,12 +55,12 @@
 .nvrainav-container a {
   // margin-bottom: 0;
   // height: 100%;
-  line-height: 52px;
+  line-height: 80px;
   padding: 0 22px;
   color: #dcdcdcf0;
   font-size: 18px;
   transition: 0.5s;
-  font-weight: lighter;
+  font-weight: 400;
   //font-family: "Lobster";
   font-family: "Source Sans 3", sans-serif;
 
@@ -75,6 +76,7 @@
 }
 
 .nvrainav-container a.active {
-  color: $rouge;
+  color: #fff;
   text-shadow: none;
+  background-color: #BC010082;
 }
