@@ -42,6 +42,10 @@
   font-weight: 400;
 }
 
+.blacknav-droite a {
+  color: #fff;
+}
+
 // test
 
 .nvrainav-container {
@@ -50,6 +54,13 @@
   display: flex;
   align-items: center;
   position: relative;
+}
+
+.nvrainav-content {
+  // background-color: blue;
+  height: 80px;
+  display: flex;
+  align-items: center;
 }
 
 .nvrainav-container a {
@@ -69,14 +80,43 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
 
-.nvrainav-container a:hover {
-  translate: 0px -5px;
-  transition: 0.3s;
-  text-shadow: #A7A7A759 0px 0px 5px;
-}
+// .nvrainav-container a:hover {
+//   translate: 0px -5px;
+//   transition: 0.3s;
+//   text-shadow: #A7A7A759 0px 0px 5px;
+// }
 
 .nvrainav-container a.active {
   color: #fff;
   text-shadow: none;
-  background-color: #BC010082;
+  background-color: #6a0b0b;
+}
+
+
+.nvrainav-container {
+  a {
+    position: relative;
+    text-decoration: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: calc(50% - 15px);
+      left: 22px;
+      width: calc(100% - 44px);
+      height: 2px;
+      background-color: #6a0b0b;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover::after {
+      transform: scaleX(1);
+    }
+  }
+
+  &.active a::after {
+    transform: scaleX(1);
+  }
 }
