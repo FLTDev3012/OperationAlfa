@@ -7,10 +7,21 @@
   align-items: center;
   justify-content: space-between;
   border-bottom: 4px solid $rouge;
+  border-bottom: 2px solid #BC0100BD;
   position: sticky;
   top: 0;
   z-index: 100;
 
+}
+
+.blacknav-gauche {
+  display: flex;
+  align-items: center;
+}
+
+.blacknav-gauche a img {
+  margin: 5px 0;
+  margin-right: 22px;
 }
 
 .blacknav-container h4{
@@ -26,38 +37,86 @@
 .blacknav-droite {
   border-left: solid 1px $rouge;
   padding-left: 10px;
-  font-family: "Lobster" !important;
+  //font-family: "Lobster" !important;
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 400;
+}
+
+.blacknav-droite a {
+  color: #fff;
 }
 
 // test
 
 .nvrainav-container {
   color: $blanc;
-  height: 60px;
+  // height: 60px;
   display: flex;
   align-items: center;
   position: relative;
 }
 
+.nvrainav-content {
+  // background-color: blue;
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
 .nvrainav-container a {
-  margin-bottom: 0;
-  height: 100%;
-  line-height: 52px;
-  padding: 0 30px;
-  color: $blanc;
-  font-size: 22px;
+  // margin-bottom: 0;
+  // height: 100%;
+  line-height: 80px;
+  padding: 0 22px;
+  color: #dcdcdcf0;
+  font-size: 18px;
   transition: 0.5s;
-  font-family: "Lobster";
+  font-weight: 400;
+  //font-family: "Lobster";
+  font-family: "Source Sans 3", sans-serif;
+
 
 }
 
-.nvrainav-container a:hover {
-  translate: 0px -5px;
-  transition: 0.3s;
-  text-shadow: #A7A7A759 0px 0px 5px;
-}
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+// .nvrainav-container a:hover {
+//   translate: 0px -5px;
+//   transition: 0.3s;
+//   text-shadow: #A7A7A759 0px 0px 5px;
+// }
 
 .nvrainav-container a.active {
-  color: $rouge;
+  color: #fff;
   text-shadow: none;
+  background-color: #6a0b0b;
+}
+
+
+.nvrainav-container {
+  a {
+    position: relative;
+    text-decoration: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: calc(50% - 15px);
+      left: 22px;
+      width: calc(100% - 44px);
+      height: 2px;
+      background-color: #6a0b0b;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover::after {
+      transform: scaleX(1);
+    }
+  }
+
+  &.active a::after {
+    transform: scaleX(1);
+  }
 }

@@ -1,29 +1,28 @@
 <div class="blacknav-container">
 
   <div class="blacknav-gauche">
-    <a href="/"><%= image_tag("logoRondTrans.png", alt: "Supprimer", size: "60x60") %></a>
-  </div>
+    <a href="/"><%= image_tag("alfaromeo_logo.png", alt: "Supprimer", size: "70x70") %></a>
 
-  <div class="nvrainav-container">
-    <%= link_to "Accueil", root_path, class: ("active" if current_page?(root_path)) %>
-    <%= link_to "Nos Véhicules", vehicules_path, class: ("active" if current_page?(vehicules_path)) %>
-    <%= link_to "Nos pièces", pieces_path, class: ("active" if current_page?(pieces_path)) %>
-    <%= link_to "Commentaires", commentaires_path, class: ("active" if current_page?(commentaires_path)) %>
-    <%= link_to "Notre équipe", members_path, class: ("active" if current_page?(members_path)) %>
-    <%= link_to "Contact", about_path, class: ("active" if current_page?(about_path)) %>
-    <%= link_to "Services", services_path, class: ("active" if current_page?(services_path)) %>
-    <% if user_signed_in? %>
-      <%= link_to dashboard_path, class: ("active" if current_page?(dashboard_path)) do %>
-        <i class="fa-solid fa-fingerprint" style="color: #ffffff;"></i>
+
+    <div class="nvrainav-container">
+      <%= link_to "Accueil", root_path, class: ("active" if current_page?(root_path)) %>
+      <%= link_to "Nos véhicules", vehicules_path, class: ("active" if current_page?(vehicules_path)) %>
+      <%= link_to "Nos pièces", pieces_path, class: ("active" if current_page?(pieces_path)) %>
+      <%= link_to "Commentaires", commentaires_path, class: ("active" if current_page?(commentaires_path)) %>
+      <%= link_to "Notre équipe", members_path, class: ("active" if current_page?(members_path)) %>
+      <%= link_to "Services", services_path, class: ("active" if current_page?(services_path)) %>
+      <% if user_signed_in? %>
+        <%= link_to dashboard_path, class: ("active" if current_page?(dashboard_path)) do %>
+          <i class="fa-solid fa-fingerprint" style="color: #ffffff;"></i>
+        <% end %>
       <% end %>
-    <% end %>
+    </div>
   </div>
 
 
 
   <div class="blacknav-droite">
-    <p>Contact:</p>
-    <h4>03 21 89 56 00</h4>
+    <%= link_to "Contact", about_path, class: ("active" if current_page?(about_path)) %>
   </div>
 
 </div>
